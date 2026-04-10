@@ -14,8 +14,8 @@
 #-----------------------------------------------------------------------------------------
 # Script information
 script_name='FP ENVIRONMENT - SYSTEM LIBRARIES HMC'
-script_version="1.0.3"
-script_date='2026/01/21'
+script_version="3.4.2"
+script_date='2026/04/09'
 
 # Define file reference path according with https link(s)
 fileref_zlib='http://www.zlib.net/current/zlib.tar.gz'

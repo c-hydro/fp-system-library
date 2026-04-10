@@ -62,3 +62,6 @@ target/
 # Data file
 *.nc
 *.txt
+
+# VS Code
+.vscode/
